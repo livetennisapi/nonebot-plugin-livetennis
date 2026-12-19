@@ -8,7 +8,7 @@ class Config(BaseModel):
 
     Set these in your bot's ``.env`` file, e.g.::
 
-        LIVETENNIS_API_KEY=ltapi_xxxxxxxx
+        LIVETENNIS_API_KEY=twjp_xxxxxxxx
     """
 
     livetennis_api_key: str = ""
